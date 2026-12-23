@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="route" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Backup Nam Shan to Mui Wo</name>
+    <desc>Trail geometry © OpenStreetMap contributors (ODbL); elevation SRTM 30 m.</desc>
+  </metadata>
+  <wpt lat="22.2541261" lon="113.9862497"><ele>83</ele><name>Nam Shan campsite</name><desc>南山營地 (AFCD).</desc><sym>Campground</sym></wpt>
+  <wpt lat="22.255468" lon="113.98663"><ele>120</ele><name>Nam Shan bus stop</name><desc>南山營地巴士站 (嶼南道). Road and bus: exit point.</desc><sym>Flag, Blue</sym></wpt>
+  <wpt lat="22.2647381" lon="114.0011881"><ele>2</ele><name>Mui Wo bus terminus</name><desc>梅窩碼頭巴士總站. Buses back toward Tung Chung.</desc><sym>Flag, Blue</sym></wpt>
+  <wpt lat="22.265074" lon="114.00231"><ele>3</ele><name>Mui Wo ferry pier</name><desc>梅窩碼頭. Ferry to Central.</desc><sym>Flag, Blue</sym></wpt>
+  <rte>
+    <name>Backup Nam Shan to Mui Wo</name>
+    <desc>備用: 南山營地 → 梅窩碼頭 (鳳凰徑第1段反向, 沿嶼南道)</desc>
+    <rtept lat="22.254046" lon="113.986366"><ele>83</ele><name>B2-001</name></rtept>
+    <rtept lat="22.254250" lon="113.986485"><ele>86</ele><name>B2-002</name></rtept>
+    <rtept lat="22.254495" lon="113.986459"><ele>88</ele><name>B2-003</name></rtept>
+    <rtept lat="22.254676" lon="113.986600"><ele>94</ele><name>B2-004</name></rtept>
+    <rtept lat="22.254858" lon="113.986741"><ele>103</ele><name>B2-005</name></rtept>
+    <rtept lat="22.255040" lon="113.986882"><ele>111</ele><name>B2-006</name></rtept>
+    <rtept lat="22.255222" lon="113.987022"><ele>117</ele><name>B2-007</name></rtept>
+    <rtept lat="22.255363" lon="113.987094"><ele>121</ele><name>B2-008</name></rtept>
+    <rtept lat="22.255504" lon="113.987166"><ele>124</ele><name>B2-009</name></rtept>
+    <rtept lat="22.255672" lon="113.987163"><ele>130</ele><name>B2-010</name></rtept>
+    <rtept lat="22.255752" lon="113.987330"><ele>133</ele><name>B2-011</name></rtept>
+    <rtept lat="22.255831" lon="113.987498"><ele>134</ele><name>B2-012</name></rtept>
+    <rtept lat="22.255876" lon="113.987337"><ele>136</ele><name>B2-013</name></rtept>
+    <rtept lat="22.256004" lon="113.987564"><ele>138</ele><name>B2-014</name></rtept>
+    <rtept lat="22.256133" lon="113.987790"><ele>138</ele><name>B2-015</name></rtept>
+    <rtept lat="22.256219" lon="113.988040"><ele>139</ele><name>B2-016</name></rtept>
+    <rtept lat="22.256210" lon="113.988249"><ele>134</ele><name>B2-017</name></rtept>
+    <rtept lat="22.256149" lon="113.988437"><ele>131</ele><name>B2-018</name></rtept>
+    <rtept lat="22.256089" lon="113.988625"><ele>127</ele><name>B2-019</name></rtept>
+    <rtept lat="22.256028" lon="113.988813"><ele>128</ele><name>B2-020</name></rtept>
+    <rtept lat="22.256056" lon="113.989035"><ele>127</ele><name>B2-021</name></rtept>
+    <rtept lat="22.256142" lon="113.989221"><ele>126</ele><name>B2-022</name></rtept>
+    <rtept lat="22.256325" lon="113.989419"><ele>122</ele><name>B2-023</name></rtept>
+    <rtept lat="22.256533" lon="113.989547"><ele>118</ele><name>B2-024</name></rtept>
+    <rtept lat="22.256740" lon="113.989675"><ele>117</ele><name>B2-025</name></rtept>
+    <rtept lat="22.256947" lon="113.989803"><ele>115</ele><name>B2-026</name></rtept>
+    <rtept lat="22.257147" lon="113.989989"><ele>107</ele><name>B2-027</name></rtept>
+    <rtept lat="22.257249" lon="113.990226"><ele>100</ele><name>B2-028</name></rtept>
+    <rtept lat="22.257297" lon="113.990488"><ele>101</ele><name>B2-029</name></rtept>
+    <rtept lat="22.257345" lon="113.990749"><ele>102</ele><name>B2-030</name></rtept>
+    <rtept lat="22.257393" lon="113.991011"><ele>100</ele><name>B2-031</name></rtept>
+    <rtept lat="22.257441" lon="113.991272"><ele>99</ele><name>B2-032</name></rtept>
+    <rtept lat="22.257549" lon="113.991441"><ele>95</ele><name>B2-033</name></rtept>
+    <rtept lat="22.257658" lon="113.991610"><ele>92</ele><name>B2-034</name></rtept>
+    <rtept lat="22.257766" lon="113.991778"><ele>91</ele><name>B2-035</name></rtept>
+    <rtept lat="22.257920" lon="113.991911"><ele>87</ele><name>B2-036</name></rtept>
+    <rtept lat="22.258075" lon="113.992044"><ele>85</ele><name>B2-037</name></rtept>
+    <rtept lat="22.258310" lon="113.992151"><ele>81</ele><name>B2-038</name></rtept>
+    <rtept lat="22.258546" lon="113.992258"><ele>76</ele><name>B2-039</name></rtept>
+    <rtept lat="22.258781" lon="113.992365"><ele>73</ele><name>B2-040</name></rtept>
+    <rtept lat="22.258908" lon="113.992504"><ele>71</ele><name>B2-041</name></rtept>
+    <rtept lat="22.259035" lon="113.992643"><ele>70</ele><name>B2-042</name></rtept>
+    <rtept lat="22.259088" lon="113.992830"><ele>71</ele><name>B2-043</name></rtept>
+    <rtept lat="22.259141" lon="113.993016"><ele>70</ele><name>B2-044</name></rtept>
+    <rtept lat="22.259148" lon="113.993257"><ele>72</ele><name>B2-045</name></rtept>
+    <rtept lat="22.259155" lon="113.993498"><ele>72</ele><name>B2-046</name></rtept>
+    <rtept lat="22.259161" lon="113.993739"><ele>69</ele><name>B2-047</name></rtept>
+    <rtept lat="22.259168" lon="113.993980"><ele>68</ele><name>B2-048</name></rtept>
+    <rtept lat="22.259200" lon="113.994138"><ele>66</ele><name>B2-049</name></rtept>
+    <rtept lat="22.259231" lon="113.994296"><ele>64</ele><name>B2-050</name></rtept>
+    <rtept lat="22.259327" lon="113.994448"><ele>58</ele><name>B2-051</name></rtept>
+    <rtept lat="22.259423" lon="113.994600"><ele>56</ele><name>B2-052</name></rtept>
+    <rtept lat="22.259562" lon="113.994742"><ele>56</ele><name>B2-053</name></rtept>
+    <rtept lat="22.259701" lon="113.994884"><ele>56</ele><name>B2-054</name></rtept>
+    <rtept lat="22.259840" lon="113.995026"><ele>55</ele><name>B2-055</name></rtept>
+    <rtept lat="22.259930" lon="113.995275"><ele>47</ele><name>B2-056</name></rtept>
+    <rtept lat="22.259913" lon="113.995426"><ele>45</ele><name>B2-057</name></rtept>
+    <rtept lat="22.259896" lon="113.995577"><ele>44</ele><name>B2-058</name></rtept>
+    <rtept lat="22.259799" lon="113.995786"><ele>46</ele><name>B2-059</name></rtept>
+    <rtept lat="22.259702" lon="113.995994"><ele>46</ele><name>B2-060</name></rtept>
+    <rtept lat="22.259605" lon="113.996203"><ele>47</ele><name>B2-061</name></rtept>
+    <rtept lat="22.259617" lon="113.996418"><ele>45</ele><name>B2-062</name></rtept>
+    <rtept lat="22.259693" lon="113.996590"><ele>42</ele><name>B2-063</name></rtept>
+    <rtept lat="22.259908" lon="113.996746"><ele>46</ele><name>B2-064</name></rtept>
+    <rtept lat="22.260050" lon="113.996744"><ele>48</ele><name>B2-065</name></rtept>
+    <rtept lat="22.260193" lon="113.996741"><ele>50</ele><name>B2-066</name></rtept>
+    <rtept lat="22.260399" lon="113.996610"><ele>47</ele><name>B2-067</name></rtept>
+    <rtept lat="22.260606" lon="113.996478"><ele>41</ele><name>B2-068</name></rtept>
+    <rtept lat="22.260812" lon="113.996347"><ele>41</ele><name>B2-069</name></rtept>
+    <rtept lat="22.261018" lon="113.996215"><ele>44</ele><name>B2-070</name></rtept>
+    <rtept lat="22.261202" lon="113.996151"><ele>47</ele><name>B2-071</name></rtept>
+    <rtept lat="22.261387" lon="113.996087"><ele>50</ele><name>B2-072</name></rtept>
+    <rtept lat="22.261537" lon="113.996098"><ele>52</ele><name>B2-073</name></rtept>
+    <rtept lat="22.261688" lon="113.996108"><ele>53</ele><name>B2-074</name></rtept>
+    <rtept lat="22.261821" lon="113.996194"><ele>53</ele><name>B2-075</name></rtept>
+    <rtept lat="22.261955" lon="113.996279"><ele>53</ele><name>B2-076</name></rtept>
+    <rtept lat="22.262132" lon="113.996465"><ele>53</ele><name>B2-077</name></rtept>
+    <rtept lat="22.262310" lon="113.996650"><ele>54</ele><name>B2-078</name></rtept>
+    <rtept lat="22.262488" lon="113.996836"><ele>54</ele><name>B2-079</name></rtept>
+    <rtept lat="22.262666" lon="113.997021"><ele>58</ele><name>B2-080</name></rtept>
+    <rtept lat="22.262843" lon="113.997206"><ele>59</ele><name>B2-081</name></rtept>
+    <rtept lat="22.262942" lon="113.997398"><ele>60</ele><name>B2-082</name></rtept>
+    <rtept lat="22.262993" lon="113.997619"><ele>61</ele><name>B2-083</name></rtept>
+    <rtept lat="22.263044" lon="113.997840"><ele>59</ele><name>B2-084</name></rtept>
+    <rtept lat="22.263130" lon="113.998001"><ele>56</ele><name>B2-085</name></rtept>
+    <rtept lat="22.263276" lon="113.998145"><ele>51</ele><name>B2-086</name></rtept>
+    <rtept lat="22.263461" lon="113.998248"><ele>48</ele><name>B2-087</name></rtept>
+    <rtept lat="22.263645" lon="113.998352"><ele>46</ele><name>B2-088</name></rtept>
+    <rtept lat="22.263757" lon="113.998489"><ele>47</ele><name>B2-089</name></rtept>
+    <rtept lat="22.263848" lon="113.998736"><ele>47</ele><name>B2-090</name></rtept>
+    <rtept lat="22.263939" lon="113.998983"><ele>45</ele><name>B2-091</name></rtept>
+    <rtept lat="22.264030" lon="113.999229"><ele>42</ele><name>B2-092</name></rtept>
+    <rtept lat="22.264037" lon="113.999505"><ele>37</ele><name>B2-093</name></rtept>
+    <rtept lat="22.264005" lon="113.999730"><ele>32</ele><name>B2-094</name></rtept>
+    <rtept lat="22.263973" lon="113.999956"><ele>27</ele><name>B2-095</name></rtept>
+    <rtept lat="22.264024" lon="114.000092"><ele>23</ele><name>B2-096</name></rtept>
+    <rtept lat="22.264074" lon="114.000229"><ele>19</ele><name>B2-097</name></rtept>
+    <rtept lat="22.264255" lon="114.000343"><ele>18</ele><name>B2-098</name></rtept>
+    <rtept lat="22.264487" lon="114.000363"><ele>21</ele><name>B2-099</name></rtept>
+    <rtept lat="22.264720" lon="114.000383"><ele>21</ele><name>B2-100</name></rtept>
+    <rtept lat="22.264952" lon="114.000402"><ele>15</ele><name>B2-101</name></rtept>
+    <rtept lat="22.265184" lon="114.000422"><ele>11</ele><name>B2-102</name></rtept>
+    <rtept lat="22.265322" lon="114.000447"><ele>9</ele><name>B2-103</name></rtept>
+    <rtept lat="22.265459" lon="114.000472"><ele>9</ele><name>B2-104</name></rtept>
+    <rtept lat="22.265550" lon="114.000539"><ele>8</ele><name>B2-105</name></rtept>
+    <rtept lat="22.265598" lon="114.000713"><ele>4</ele><name>B2-106</name></rtept>
+    <rtept lat="22.265542" lon="114.000960"><ele>2</ele><name>B2-107</name></rtept>
+    <rtept lat="22.265486" lon="114.001207"><ele>1</ele><name>B2-108</name></rtept>
+    <rtept lat="22.265423" lon="114.001354"><ele>1</ele><name>B2-109</name></rtept>
+    <rtept lat="22.265361" lon="114.001501"><ele>1</ele><name>B2-110</name></rtept>
+    <rtept lat="22.265222" lon="114.001701"><ele>1</ele><name>B2-111</name></rtept>
+  </rte>
+</gpx>
