@@ -1,0 +1,494 @@
+{
+ "method": "distance: haversine; elevation: SRTM30m (opentopodata, bilinear); ascent/descent: resampled every 20 m, 100 m moving average, 3 m hysteresis. steepest_descent: largest average drop over any 300 m / 1 km of track in walking direction, same smoothed profile. SRTM smooths the ground: summits read low and short steep steps do not show.",
+ "files": {
+  "v3_day1_ma_on_shan_village_to_ngong_ping_camp.gpx": {
+   "distance_km": 2.98,
+   "ascent_m": 202,
+   "descent_m": 42,
+   "min_ele_m": 198,
+   "max_ele_m": 401,
+   "point_count": 137,
+   "max_gap_m": 29.3,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 8.1,
+     "from_km": 0.0,
+     "to_km": 0.3,
+     "ele_from_m": 224,
+     "ele_to_m": 200,
+     "mid_lat": 22.40719,
+     "mid_lon": 114.2372,
+     "near": "Ma On Shan barbecue site (94 m from window midpoint)"
+    },
+    "1km": {
+     "gradient_pct": 0,
+     "from_km": 1.98,
+     "to_km": 2.98,
+     "ele_from_m": 373,
+     "ele_to_m": 384,
+     "mid_lat": 22.39466,
+     "mid_lon": 114.25123,
+     "near": "Ngong Ping campsite (257 m from window midpoint)"
+    }
+   },
+   "geojson": "v3_day1_ma_on_shan_village_to_ngong_ping_camp.geojson"
+  },
+  "v3_day1_inreach_course_200pt.gpx": {
+   "distance_km": 2.98,
+   "ascent_m": 202,
+   "descent_m": 42,
+   "min_ele_m": 198,
+   "max_ele_m": 401,
+   "point_count": 137,
+   "max_gap_m": 29.3,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 8.1,
+     "from_km": 0.0,
+     "to_km": 0.3,
+     "ele_from_m": 224,
+     "ele_to_m": 200,
+     "mid_lat": 22.40719,
+     "mid_lon": 114.2372,
+     "near": "Ma On Shan barbecue site (94 m from window midpoint)"
+    },
+    "1km": {
+     "gradient_pct": 0,
+     "from_km": 1.98,
+     "to_km": 2.98,
+     "ele_from_m": 373,
+     "ele_to_m": 384,
+     "mid_lat": 22.39466,
+     "mid_lon": 114.25123,
+     "near": "Ngong Ping campsite (257 m from window midpoint)"
+    }
+   }
+  },
+  "v3_extra_ma_on_shan_summit_return.gpx": {
+   "distance_km": 5.93,
+   "ascent_m": 317,
+   "descent_m": 317,
+   "min_ele_m": 384,
+   "max_ele_m": 677,
+   "point_count": 287,
+   "max_gap_m": 29.8,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 28.4,
+     "from_km": 3.04,
+     "to_km": 3.34,
+     "ele_from_m": 663,
+     "ele_to_m": 577,
+     "mid_lat": 22.40775,
+     "mid_lon": 114.25171,
+     "near": "Summit cone turn-back point (30 m from window midpoint)"
+    },
+    "1km": {
+     "gradient_pct": 14.3,
+     "from_km": 3.74,
+     "to_km": 4.74,
+     "ele_from_m": 550,
+     "ele_to_m": 408,
+     "mid_lat": 22.40045,
+     "mid_lon": 114.25367,
+     "near": "Ma On Au saddle (584 m from window midpoint)"
+    }
+   },
+   "geojson": "v3_extra_ma_on_shan_summit_return.geojson"
+  },
+  "v3_extra_summit_inreach_course_200pt.gpx": {
+   "distance_km": 5.93,
+   "ascent_m": 309,
+   "descent_m": 309,
+   "min_ele_m": 384,
+   "max_ele_m": 677,
+   "point_count": 181,
+   "max_gap_m": 74.2,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 28.2,
+     "from_km": 3.04,
+     "to_km": 3.34,
+     "ele_from_m": 662,
+     "ele_to_m": 577,
+     "mid_lat": 22.40772,
+     "mid_lon": 114.25172,
+     "near": "Summit cone turn-back point (27 m from window midpoint)"
+    },
+    "1km": {
+     "gradient_pct": 14.0,
+     "from_km": 3.74,
+     "to_km": 4.74,
+     "ele_from_m": 550,
+     "ele_to_m": 410,
+     "mid_lat": 22.40043,
+     "mid_lon": 114.25364,
+     "near": "Ma On Au saddle (586 m from window midpoint)"
+    }
+   }
+  },
+  "v3_day2_ngong_ping_camp_back_to_village.gpx": {
+   "distance_km": 2.98,
+   "ascent_m": 39,
+   "descent_m": 202,
+   "min_ele_m": 198,
+   "max_ele_m": 401,
+   "point_count": 137,
+   "max_gap_m": 29.3,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 18.3,
+     "from_km": 0.94,
+     "to_km": 1.24,
+     "ele_from_m": 384,
+     "ele_to_m": 329,
+     "mid_lat": 22.39832,
+     "mid_lon": 114.24818,
+     "near": "MacLehose 4 junction (278 m from window midpoint)"
+    },
+    "1km": {
+     "gradient_pct": 14.1,
+     "from_km": 0.84,
+     "to_km": 1.84,
+     "ele_from_m": 399,
+     "ele_to_m": 258,
+     "mid_lat": 22.4002,
+     "mid_lon": 114.24684,
+     "near": "Village bus terminus (380 m from window midpoint)"
+    }
+   },
+   "geojson": "v3_day2_ngong_ping_camp_back_to_village.geojson"
+  },
+  "v3_day2_inreach_course_200pt.gpx": {
+   "distance_km": 2.98,
+   "ascent_m": 39,
+   "descent_m": 202,
+   "min_ele_m": 198,
+   "max_ele_m": 401,
+   "point_count": 137,
+   "max_gap_m": 29.3,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 18.3,
+     "from_km": 0.94,
+     "to_km": 1.24,
+     "ele_from_m": 384,
+     "ele_to_m": 329,
+     "mid_lat": 22.39832,
+     "mid_lon": 114.24818,
+     "near": "MacLehose 4 junction (278 m from window midpoint)"
+    },
+    "1km": {
+     "gradient_pct": 14.1,
+     "from_km": 0.84,
+     "to_km": 1.84,
+     "ele_from_m": 399,
+     "ele_to_m": 258,
+     "mid_lat": 22.4002,
+     "mid_lon": 114.24684,
+     "near": "Village bus terminus (380 m from window midpoint)"
+    }
+   }
+  },
+  "v3_day2_alt_ngong_ping_camp_to_sai_kung.gpx": {
+   "distance_km": 5.22,
+   "ascent_m": 13,
+   "descent_m": 387,
+   "min_ele_m": 8,
+   "max_ele_m": 394,
+   "point_count": 249,
+   "max_gap_m": 29.9,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 15.9,
+     "from_km": 4.04,
+     "to_km": 4.34,
+     "ele_from_m": 90,
+     "ele_to_m": 42,
+     "mid_lat": 22.38281,
+     "mid_lon": 114.26615,
+     "near": "Po Lo Che (172 m from window midpoint)"
+    },
+    "1km": {
+     "gradient_pct": 13.2,
+     "from_km": 1.18,
+     "to_km": 2.18,
+     "ele_from_m": 358,
+     "ele_to_m": 227,
+     "mid_lat": 22.38313,
+     "mid_lon": 114.2479,
+     "near": "Ngong Ping campsite (1082 m from window midpoint)"
+    }
+   },
+   "geojson": "v3_day2_alt_ngong_ping_camp_to_sai_kung.geojson"
+  },
+  "v3_day2_alt_sai_kung_inreach_course_200pt.gpx": {
+   "distance_km": 5.22,
+   "ascent_m": 16,
+   "descent_m": 390,
+   "min_ele_m": 8,
+   "max_ele_m": 394,
+   "point_count": 148,
+   "max_gap_m": 73.4,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 15.8,
+     "from_km": 4.06,
+     "to_km": 4.36,
+     "ele_from_m": 87,
+     "ele_to_m": 39,
+     "mid_lat": 22.38275,
+     "mid_lon": 114.26638,
+     "near": "Po Lo Che (196 m from window midpoint)"
+    },
+    "1km": {
+     "gradient_pct": 13.2,
+     "from_km": 1.18,
+     "to_km": 2.18,
+     "ele_from_m": 358,
+     "ele_to_m": 226,
+     "mid_lat": 22.38313,
+     "mid_lon": 114.24792,
+     "near": "Ngong Ping campsite (1081 m from window midpoint)"
+    }
+   }
+  },
+  "v3_day2_alt_pyramid_hill_viewpoint_return.gpx": {
+   "distance_km": 0.95,
+   "ascent_m": 18,
+   "descent_m": 18,
+   "min_ele_m": 384,
+   "max_ele_m": 404,
+   "point_count": 45,
+   "max_gap_m": 29.3,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 3.5,
+     "from_km": 0.64,
+     "to_km": 0.94,
+     "ele_from_m": 395,
+     "ele_to_m": 385,
+     "mid_lat": 22.39187,
+     "mid_lon": 114.25261,
+     "near": "Ngong Ping campsite (150 m from window midpoint)"
+    }
+   },
+   "geojson": "v3_day2_alt_pyramid_hill_viewpoint_return.geojson"
+  },
+  "v3_day2_alt_pyramid_inreach_course_200pt.gpx": {
+   "distance_km": 0.95,
+   "ascent_m": 18,
+   "descent_m": 18,
+   "min_ele_m": 384,
+   "max_ele_m": 404,
+   "point_count": 45,
+   "max_gap_m": 29.3,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 3.5,
+     "from_km": 0.64,
+     "to_km": 0.94,
+     "ele_from_m": 395,
+     "ele_to_m": 385,
+     "mid_lat": 22.39187,
+     "mid_lon": 114.25261,
+     "near": "Ngong Ping campsite (150 m from window midpoint)"
+    }
+   }
+  },
+  "v3b_day1_pineapple_dam_to_lead_mine_pass_camp.gpx": {
+   "distance_km": 5.16,
+   "ascent_m": 263,
+   "descent_m": 53,
+   "min_ele_m": 174,
+   "max_ele_m": 384,
+   "point_count": 244,
+   "max_gap_m": 29.8,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 11.5,
+     "from_km": 1.34,
+     "to_km": 1.64,
+     "ele_from_m": 246,
+     "ele_to_m": 212,
+     "mid_lat": 22.39009,
+     "mid_lon": 114.14677,
+     "near": "Pineapple Dam (694 m from window midpoint)"
+    },
+    "1km": {
+     "gradient_pct": 4.2,
+     "from_km": 1.12,
+     "to_km": 2.12,
+     "ele_from_m": 247,
+     "ele_to_m": 205,
+     "mid_lat": 22.39112,
+     "mid_lon": 114.14745,
+     "near": "Lead Mine Pass forest track junction (774 m from window midpoint)"
+    }
+   },
+   "geojson": "v3b_day1_pineapple_dam_to_lead_mine_pass_camp.geojson"
+  },
+  "v3b_day1_inreach_course_200pt.gpx": {
+   "distance_km": 5.15,
+   "ascent_m": 258,
+   "descent_m": 50,
+   "min_ele_m": 174,
+   "max_ele_m": 384,
+   "point_count": 143,
+   "max_gap_m": 69.7,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 11.4,
+     "from_km": 1.34,
+     "to_km": 1.64,
+     "ele_from_m": 246,
+     "ele_to_m": 212,
+     "mid_lat": 22.3901,
+     "mid_lon": 114.14679,
+     "near": "Pineapple Dam (697 m from window midpoint)"
+    },
+    "1km": {
+     "gradient_pct": 4.2,
+     "from_km": 1.1,
+     "to_km": 2.1,
+     "ele_from_m": 247,
+     "ele_to_m": 204,
+     "mid_lat": 22.39097,
+     "mid_lon": 114.14742,
+     "near": "Lead Mine Pass forest track junction (790 m from window midpoint)"
+    }
+   }
+  },
+  "v3b_day2_lead_mine_pass_tai_mo_shan_route_twisk.gpx": {
+   "distance_km": 9.48,
+   "ascent_m": 595,
+   "descent_m": 501,
+   "min_ele_m": 384,
+   "max_ele_m": 917,
+   "point_count": 438,
+   "max_gap_m": 30.0,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 16.5,
+     "from_km": 7.44,
+     "to_km": 7.74,
+     "ele_from_m": 693,
+     "ele_to_m": 643,
+     "mid_lat": 22.41078,
+     "mid_lon": 114.11703,
+     "near": "Road / ML8 split (138 m from window midpoint)"
+    },
+    "1km": {
+     "gradient_pct": 13.0,
+     "from_km": 8.08,
+     "to_km": 9.08,
+     "ele_from_m": 615,
+     "ele_to_m": 485,
+     "mid_lat": 22.40575,
+     "mid_lon": 114.11032,
+     "near": "Route Twisk bus stop (574 m from window midpoint)"
+    }
+   },
+   "geojson": "v3b_day2_lead_mine_pass_tai_mo_shan_route_twisk.geojson"
+  },
+  "v3b_day2_inreach_course_200pt.gpx": {
+   "distance_km": 9.36,
+   "ascent_m": 594,
+   "descent_m": 500,
+   "min_ele_m": 384,
+   "max_ele_m": 917,
+   "point_count": 197,
+   "max_gap_m": 74.8,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 16.4,
+     "from_km": 7.98,
+     "to_km": 8.28,
+     "ele_from_m": 615,
+     "ele_to_m": 566,
+     "mid_lat": 22.40755,
+     "mid_lon": 114.11269,
+     "near": "Road / ML8 split (710 m from window midpoint)"
+    },
+    "1km": {
+     "gradient_pct": 13.2,
+     "from_km": 7.98,
+     "to_km": 8.98,
+     "ele_from_m": 615,
+     "ele_to_m": 484,
+     "mid_lat": 22.40569,
+     "mid_lon": 114.11019,
+     "near": "Route Twisk bus stop (564 m from window midpoint)"
+    }
+   }
+  },
+  "v3_both_days.gpx": {
+   "distance_km": 11.89,
+   "ascent_m": 558,
+   "descent_m": 561,
+   "point_count": 561,
+   "min_ele_m": 198,
+   "max_ele_m": 677,
+   "max_gap_m": 29.8,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 28.4,
+     "from_km": 3.04,
+     "to_km": 3.34,
+     "ele_from_m": 663,
+     "ele_to_m": 577,
+     "mid_lat": 22.40775,
+     "mid_lon": 114.25171,
+     "near": "Summit cone turn-back point (30 m from window midpoint)",
+     "track": "Ma On Shan summit and back"
+    },
+    "1km": {
+     "gradient_pct": 14.3,
+     "from_km": 3.74,
+     "to_km": 4.74,
+     "ele_from_m": 550,
+     "ele_to_m": 408,
+     "mid_lat": 22.40045,
+     "mid_lon": 114.25367,
+     "near": "Ma On Au saddle (584 m from window midpoint)",
+     "track": "Ma On Shan summit and back"
+    }
+   },
+   "geojson": "v3_both_days.geojson"
+  },
+  "v3b_both_days.gpx": {
+   "distance_km": 14.64,
+   "ascent_m": 858,
+   "descent_m": 554,
+   "point_count": 682,
+   "min_ele_m": 174,
+   "max_ele_m": 917,
+   "max_gap_m": 30.0,
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 16.5,
+     "from_km": 7.44,
+     "to_km": 7.74,
+     "ele_from_m": 693,
+     "ele_to_m": 643,
+     "mid_lat": 22.41078,
+     "mid_lon": 114.11703,
+     "near": "Road / ML8 split (138 m from window midpoint)",
+     "track": "Backup D2 Lead Mine Pass, Tai Mo Shan, Route Twisk"
+    },
+    "1km": {
+     "gradient_pct": 13.0,
+     "from_km": 8.08,
+     "to_km": 9.08,
+     "ele_from_m": 615,
+     "ele_to_m": 485,
+     "mid_lat": 22.40575,
+     "mid_lon": 114.11032,
+     "near": "Route Twisk bus stop (574 m from window midpoint)",
+     "track": "Backup D2 Lead Mine Pass, Tai Mo Shan, Route Twisk"
+    }
+   },
+   "geojson": "v3b_both_days.geojson"
+  }
+ }
+}
