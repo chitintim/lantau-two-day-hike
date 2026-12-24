@@ -1,0 +1,252 @@
+{
+ "method": "distance haversine; elevation SRTM30m (opentopodata, bilinear); ascent/descent 20 m resample, 100 m mean, 3 m hysteresis. road_m: metres matched to OSM vehicle road or vehicle track (any surface). Surface from OSM tags only, not ground-checked. est_loaded_time_h: estimate (km/3.5 + up/500 + down/1500, +15%). SRTM smooths the ground: summits read low, short steep steps do not show.",
+ "files": {
+  "v4_day1_ma_on_shan_village_taxi_to_ngong_ping_camp.gpx": {
+   "distance_km": 1.84,
+   "ascent_m": 149,
+   "descent_m": 18,
+   "min_ele_m": 256,
+   "max_ele_m": 401,
+   "point_count": 86,
+   "max_gap_m": 29.3,
+   "est_loaded_time_h": 1.0,
+   "road_m": 333,
+   "trail_m": 1512,
+   "trail_detail_m": {
+    "earth_or_rock_path": 792,
+    "surface_untagged_trail": 646,
+    "paved_footway": 75,
+    "steps": 0,
+    "dirt_track": 0,
+    "unmatched": 0
+   },
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 3.5,
+     "from_km": 1.02,
+     "to_km": 1.32,
+     "mid_lat": 22.39532,
+     "mid_lon": 114.24978
+    },
+    "1km": {
+     "gradient_pct": 0,
+     "from_km": 0.84,
+     "to_km": 1.84,
+     "mid_lat": 22.39467,
+     "mid_lon": 114.25121
+    }
+   },
+   "geojson": "v4_day1_ma_on_shan_village_taxi_to_ngong_ping_camp.geojson"
+  },
+  "v4_day1_inreach_course_200pt.gpx": {
+   "distance_km": 1.84,
+   "ascent_m": 149,
+   "descent_m": 18,
+   "min_ele_m": 256,
+   "max_ele_m": 401,
+   "point_count": 86,
+   "max_gap_m": 29.3,
+   "est_loaded_time_h": 1.0,
+   "road_m": 333,
+   "trail_m": 1512,
+   "trail_detail_m": {
+    "earth_or_rock_path": 792,
+    "surface_untagged_trail": 646,
+    "paved_footway": 75,
+    "steps": 0,
+    "dirt_track": 0,
+    "unmatched": 0
+   },
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 3.5,
+     "from_km": 1.02,
+     "to_km": 1.32,
+     "mid_lat": 22.39532,
+     "mid_lon": 114.24978
+    },
+    "1km": {
+     "gradient_pct": 0,
+     "from_km": 0.84,
+     "to_km": 1.84,
+     "mid_lat": 22.39467,
+     "mid_lon": 114.25121
+    }
+   }
+  },
+  "v4_extra_ma_on_shan_summit_return.gpx": {
+   "distance_km": 5.93,
+   "ascent_m": 317,
+   "descent_m": 317,
+   "min_ele_m": 384,
+   "max_ele_m": 677,
+   "point_count": 287,
+   "max_gap_m": 29.8,
+   "est_loaded_time_h": 2.9,
+   "road_m": 0,
+   "trail_m": 5935,
+   "trail_detail_m": {
+    "earth_or_rock_path": 4544,
+    "surface_untagged_trail": 1140,
+    "paved_footway": 0,
+    "steps": 251,
+    "dirt_track": 0,
+    "unmatched": 0
+   },
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 28.4,
+     "from_km": 3.04,
+     "to_km": 3.34,
+     "mid_lat": 22.40775,
+     "mid_lon": 114.25171
+    },
+    "1km": {
+     "gradient_pct": 14.3,
+     "from_km": 3.74,
+     "to_km": 4.74,
+     "mid_lat": 22.40045,
+     "mid_lon": 114.25367
+    }
+   },
+   "geojson": "v4_extra_ma_on_shan_summit_return.geojson"
+  },
+  "v4_extra_summit_inreach_course_200pt.gpx": {
+   "distance_km": 5.93,
+   "ascent_m": 309,
+   "descent_m": 309,
+   "min_ele_m": 384,
+   "max_ele_m": 677,
+   "point_count": 181,
+   "max_gap_m": 74.2,
+   "est_loaded_time_h": 2.9,
+   "road_m": 0,
+   "trail_m": 5930,
+   "trail_detail_m": {
+    "earth_or_rock_path": 4520,
+    "surface_untagged_trail": 1139,
+    "paved_footway": 0,
+    "steps": 271,
+    "dirt_track": 0,
+    "unmatched": 0
+   },
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 28.2,
+     "from_km": 3.04,
+     "to_km": 3.34,
+     "mid_lat": 22.40772,
+     "mid_lon": 114.25172
+    },
+    "1km": {
+     "gradient_pct": 14.0,
+     "from_km": 3.74,
+     "to_km": 4.74,
+     "mid_lat": 22.40043,
+     "mid_lon": 114.25364
+    }
+   }
+  },
+  "v4_day2_ngong_ping_camp_old_path_to_po_lo_che.gpx": {
+   "distance_km": 4.4,
+   "ascent_m": 7,
+   "descent_m": 292,
+   "min_ele_m": 95,
+   "max_ele_m": 394,
+   "point_count": 214,
+   "max_gap_m": 29.9,
+   "est_loaded_time_h": 1.7,
+   "road_m": 537,
+   "trail_m": 3860,
+   "trail_detail_m": {
+    "earth_or_rock_path": 2636,
+    "surface_untagged_trail": 1123,
+    "paved_footway": 24,
+    "steps": 77,
+    "dirt_track": 0,
+    "unmatched": 0
+   },
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 15.4,
+     "from_km": 1.18,
+     "to_km": 1.48,
+     "mid_lat": 22.38483,
+     "mid_lon": 114.24724
+    },
+    "1km": {
+     "gradient_pct": 10.3,
+     "from_km": 2.02,
+     "to_km": 3.02,
+     "mid_lat": 22.38491,
+     "mid_lon": 114.2495
+    }
+   },
+   "geojson": "v4_day2_ngong_ping_camp_old_path_to_po_lo_che.geojson"
+  },
+  "v4_day2_inreach_course_200pt.gpx": {
+   "distance_km": 4.39,
+   "ascent_m": 8,
+   "descent_m": 294,
+   "min_ele_m": 95,
+   "max_ele_m": 394,
+   "point_count": 126,
+   "max_gap_m": 73.4,
+   "est_loaded_time_h": 1.7,
+   "road_m": 537,
+   "trail_m": 3855,
+   "trail_detail_m": {
+    "earth_or_rock_path": 2641,
+    "surface_untagged_trail": 1115,
+    "paved_footway": 24,
+    "steps": 76,
+    "dirt_track": 0,
+    "unmatched": 0
+   },
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 15.2,
+     "from_km": 1.18,
+     "to_km": 1.48,
+     "mid_lat": 22.38482,
+     "mid_lon": 114.24724
+    },
+    "1km": {
+     "gradient_pct": 10.3,
+     "from_km": 2.02,
+     "to_km": 3.02,
+     "mid_lat": 22.38492,
+     "mid_lon": 114.24951
+    }
+   }
+  },
+  "v4_both_days.gpx": {
+   "distance_km": 12.17,
+   "ascent_m": 473,
+   "descent_m": 627,
+   "point_count": 587,
+   "road_m": 870,
+   "trail_m": 11307,
+   "est_loaded_time_h": 5.6,
+   "geojson": "v4_both_days.geojson",
+   "steepest_descent": {
+    "300m": {
+     "gradient_pct": 28.4,
+     "from_km": 3.04,
+     "to_km": 3.34,
+     "mid_lat": 22.40775,
+     "mid_lon": 114.25171,
+     "track": "Ma On Shan summit and back (day packs)"
+    },
+    "1km": {
+     "gradient_pct": 14.3,
+     "from_km": 3.74,
+     "to_km": 4.74,
+     "mid_lat": 22.40045,
+     "mid_lon": 114.25367,
+     "track": "Ma On Shan summit and back (day packs)"
+    }
+   }
+  }
+ }
+}

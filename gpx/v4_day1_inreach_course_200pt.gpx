@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-build" xmlns="http://www.topografix.com/GPX/1/1">
+  <wpt lat="22.401930" lon="114.243660"><ele>256</ele><name>Start: Ma On Shan Village by taxi 馬鞍山村</name><desc>Taxi drop at 馬鞍山村 bus terminus (NR84). Toilet nearby. Carry all water: fill before the taxi. About 400 m of village lane before the trail.</desc><sym>Flag, Blue</sym></wpt>
+  <wpt lat="22.400830" lon="114.246300"><ele>305</ele><name>Road ends, trail starts 車路盡頭</name><desc>Vehicle road ends about here. If the taxi driver will drive to this point, start here instead: broken steep surface, may refuse.</desc><sym>Flag, Green</sym></wpt>
+  <wpt lat="22.395929" lon="114.248976"><ele>401</ele><name>Junction MacLehose 4 麥理浩徑第4段</name><desc>馬鞍山郊遊徑 meets MacLehose 4: camp one way, 馬鞍坳 and summit the other.</desc><sym>Flag, Green</sym></wpt>
+  <wpt lat="22.392350" lon="114.251250"><ele>385</ele><name>Ngong Ping Campsite 昂平營地 (no water)</name><desc>昂平營地 grass plateau. No water or tap at this campsite. Exposed to wind. Watch for paragliders landing.</desc><sym>Campground</sym></wpt>
+  <wpt lat="22.392290" lon="114.251610"><ele>388</ele><name>Camp dry toilet 昂平旱廁 (no water)</name><desc>Dry toilet beside the camp. No water or tap at this campsite.</desc><sym>Restroom</sym></wpt>
+  <rte>
+    <name>D1 Ma On Shan Village to Ngong Ping camp</name>
+    <desc>Day 1: taxi to 馬鞍山村, 馬鞍山郊遊徑 to 昂平營地. Full packs.</desc>
+    <rtept lat="22.401933" lon="114.243627"><ele>256</ele><name>D1V4-001</name></rtept>
+    <rtept lat="22.402050" lon="114.243637"><ele>256</ele><name>D1V4-002</name></rtept>
+    <rtept lat="22.402180" lon="114.243826"><ele>261</ele><name>D1V4-003</name></rtept>
+    <rtept lat="22.402348" lon="114.243831"><ele>262</ele><name>D1V4-004</name></rtept>
+    <rtept lat="22.402515" lon="114.243837"><ele>263</ele><name>D1V4-005</name></rtept>
+    <rtept lat="22.402381" lon="114.244034"><ele>268</ele><name>D1V4-006</name></rtept>
+    <rtept lat="22.402371" lon="114.244269"><ele>275</ele><name>D1V4-007</name></rtept>
+    <rtept lat="22.402361" lon="114.244504"><ele>279</ele><name>D1V4-008</name></rtept>
+    <rtept lat="22.402232" lon="114.244647"><ele>280</ele><name>D1V4-009</name></rtept>
+    <rtept lat="22.402103" lon="114.244791"><ele>282</ele><name>D1V4-010</name></rtept>
+    <rtept lat="22.401920" lon="114.244901"><ele>282</ele><name>D1V4-011</name></rtept>
+    <rtept lat="22.401737" lon="114.245010"><ele>286</ele><name>D1V4-012</name></rtept>
+    <rtept lat="22.401554" lon="114.245120"><ele>290</ele><name>D1V4-013</name></rtept>
+    <rtept lat="22.401377" lon="114.245330"><ele>295</ele><name>D1V4-014</name></rtept>
+    <rtept lat="22.401199" lon="114.245540"><ele>293</ele><name>D1V4-015</name></rtept>
+    <rtept lat="22.401022" lon="114.245751"><ele>291</ele><name>D1V4-016</name></rtept>
+    <rtept lat="22.400937" lon="114.245925"><ele>293</ele><name>D1V4-017</name></rtept>
+    <rtept lat="22.400853" lon="114.246100"><ele>296</ele><name>D1V4-018</name></rtept>
+    <rtept lat="22.400768" lon="114.246274"><ele>304</ele><name>D1V4-019</name></rtept>
+    <rtept lat="22.400661" lon="114.246297"><ele>305</ele><name>D1V4-020</name></rtept>
+    <rtept lat="22.400506" lon="114.246399"><ele>308</ele><name>D1V4-021</name></rtept>
+    <rtept lat="22.400351" lon="114.246500"><ele>312</ele><name>D1V4-022</name></rtept>
+    <rtept lat="22.400196" lon="114.246602"><ele>315</ele><name>D1V4-023</name></rtept>
+    <rtept lat="22.400199" lon="114.246755"><ele>317</ele><name>D1V4-024</name></rtept>
+    <rtept lat="22.400203" lon="114.246909"><ele>318</ele><name>D1V4-025</name></rtept>
+    <rtept lat="22.400084" lon="114.247079"><ele>319</ele><name>D1V4-026</name></rtept>
+    <rtept lat="22.399879" lon="114.247174"><ele>320</ele><name>D1V4-027</name></rtept>
+    <rtept lat="22.399674" lon="114.247269"><ele>324</ele><name>D1V4-028</name></rtept>
+    <rtept lat="22.399469" lon="114.247364"><ele>331</ele><name>D1V4-029</name></rtept>
+    <rtept lat="22.399344" lon="114.247509"><ele>335</ele><name>D1V4-030</name></rtept>
+    <rtept lat="22.399218" lon="114.247654"><ele>337</ele><name>D1V4-031</name></rtept>
+    <rtept lat="22.399001" lon="114.247712"><ele>341</ele><name>D1V4-032</name></rtept>
+    <rtept lat="22.398938" lon="114.247817"><ele>341</ele><name>D1V4-033</name></rtept>
+    <rtept lat="22.398715" lon="114.247949"><ele>348</ele><name>D1V4-034</name></rtept>
+    <rtept lat="22.398491" lon="114.248081"><ele>357</ele><name>D1V4-035</name></rtept>
+    <rtept lat="22.398267" lon="114.248213"><ele>364</ele><name>D1V4-036</name></rtept>
+    <rtept lat="22.398043" lon="114.248346"><ele>368</ele><name>D1V4-037</name></rtept>
+    <rtept lat="22.397993" lon="114.248427"><ele>368</ele><name>D1V4-038</name></rtept>
+    <rtept lat="22.397875" lon="114.248436"><ele>370</ele><name>D1V4-039</name></rtept>
+    <rtept lat="22.397690" lon="114.248597"><ele>372</ele><name>D1V4-040</name></rtept>
+    <rtept lat="22.397514" lon="114.248633"><ele>377</ele><name>D1V4-041</name></rtept>
+    <rtept lat="22.397355" lon="114.248602"><ele>381</ele><name>D1V4-042</name></rtept>
+    <rtept lat="22.397197" lon="114.248571"><ele>385</ele><name>D1V4-043</name></rtept>
+    <rtept lat="22.397000" lon="114.248607"><ele>388</ele><name>D1V4-044</name></rtept>
+    <rtept lat="22.396804" lon="114.248643"><ele>392</ele><name>D1V4-045</name></rtept>
+    <rtept lat="22.396607" lon="114.248678"><ele>396</ele><name>D1V4-046</name></rtept>
+    <rtept lat="22.396381" lon="114.248778"><ele>399</ele><name>D1V4-047</name></rtept>
+    <rtept lat="22.396155" lon="114.248877"><ele>401</ele><name>D1V4-048</name></rtept>
+    <rtept lat="22.395929" lon="114.248976"><ele>401</ele><name>D1V4-049</name></rtept>
+    <rtept lat="22.395792" lon="114.249150"><ele>399</ele><name>D1V4-050</name></rtept>
+    <rtept lat="22.395655" lon="114.249324"><ele>397</ele><name>D1V4-051</name></rtept>
+    <rtept lat="22.395518" lon="114.249498"><ele>394</ele><name>D1V4-052</name></rtept>
+    <rtept lat="22.395381" lon="114.249672"><ele>391</ele><name>D1V4-053</name></rtept>
+    <rtept lat="22.395302" lon="114.249811"><ele>389</ele><name>D1V4-054</name></rtept>
+    <rtept lat="22.395223" lon="114.249950"><ele>388</ele><name>D1V4-055</name></rtept>
+    <rtept lat="22.395180" lon="114.250206"><ele>389</ele><name>D1V4-056</name></rtept>
+    <rtept lat="22.395209" lon="114.250308"><ele>389</ele><name>D1V4-057</name></rtept>
+    <rtept lat="22.395078" lon="114.250441"><ele>387</ele><name>D1V4-058</name></rtept>
+    <rtept lat="22.395050" lon="114.250595"><ele>387</ele><name>D1V4-059</name></rtept>
+    <rtept lat="22.395080" lon="114.250733"><ele>387</ele><name>D1V4-060</name></rtept>
+    <rtept lat="22.394989" lon="114.250981"><ele>388</ele><name>D1V4-061</name></rtept>
+    <rtept lat="22.394852" lon="114.251059"><ele>388</ele><name>D1V4-062</name></rtept>
+    <rtept lat="22.394714" lon="114.251137"><ele>388</ele><name>D1V4-063</name></rtept>
+    <rtept lat="22.394580" lon="114.251373"><ele>393</ele><name>D1V4-064</name></rtept>
+    <rtept lat="22.394446" lon="114.251609"><ele>392</ele><name>D1V4-065</name></rtept>
+    <rtept lat="22.394311" lon="114.251845"><ele>392</ele><name>D1V4-066</name></rtept>
+    <rtept lat="22.394075" lon="114.251939"><ele>391</ele><name>D1V4-067</name></rtept>
+    <rtept lat="22.393838" lon="114.252032"><ele>392</ele><name>D1V4-068</name></rtept>
+    <rtept lat="22.393655" lon="114.252047"><ele>389</ele><name>D1V4-069</name></rtept>
+    <rtept lat="22.393472" lon="114.252062"><ele>389</ele><name>D1V4-070</name></rtept>
+    <rtept lat="22.393278" lon="114.252010"><ele>389</ele><name>D1V4-071</name></rtept>
+    <rtept lat="22.393078" lon="114.252097"><ele>394</ele><name>D1V4-072</name></rtept>
+    <rtept lat="22.392858" lon="114.252086"><ele>395</ele><name>D1V4-073</name></rtept>
+    <rtept lat="22.392638" lon="114.252075"><ele>394</ele><name>D1V4-074</name></rtept>
+    <rtept lat="22.392494" lon="114.252143"><ele>393</ele><name>D1V4-075</name></rtept>
+    <rtept lat="22.392350" lon="114.252211"><ele>394</ele><name>D1V4-076</name></rtept>
+    <rtept lat="22.392116" lon="114.252204"><ele>393</ele><name>D1V4-077</name></rtept>
+    <rtept lat="22.391883" lon="114.252198"><ele>391</ele><name>D1V4-078</name></rtept>
+    <rtept lat="22.391763" lon="114.252259"><ele>393</ele><name>D1V4-079</name></rtept>
+    <rtept lat="22.391768" lon="114.252040"><ele>390</ele><name>D1V4-080</name></rtept>
+    <rtept lat="22.391774" lon="114.251821"><ele>388</ele><name>D1V4-081</name></rtept>
+    <rtept lat="22.391872" lon="114.251653"><ele>386</ele><name>D1V4-082</name></rtept>
+    <rtept lat="22.391971" lon="114.251485"><ele>385</ele><name>D1V4-083</name></rtept>
+    <rtept lat="22.392069" lon="114.251317"><ele>385</ele><name>D1V4-084</name></rtept>
+    <rtept lat="22.392186" lon="114.251299"><ele>385</ele><name>D1V4-085</name></rtept>
+    <rtept lat="22.392274" lon="114.251186"><ele>384</ele><name>D1V4-086</name></rtept>
+  </rte>
+</gpx>
